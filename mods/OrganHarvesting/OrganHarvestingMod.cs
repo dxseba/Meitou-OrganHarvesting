@@ -17,6 +17,7 @@ public sealed class OrganHarvestingMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         int missing = Organs.Count(id => context.Data.Find(id) is null);
         if (missing > 0) context.LogError($"{missing} organ item(s) of HarvestOrgans.mod are missing: enable the original mod (Workshop 3778746024)");
 

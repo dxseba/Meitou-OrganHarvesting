@@ -223,7 +223,7 @@ sealed class HarvestSystem(ModContext context, CombatSystem? combat, CaptiveSyst
 
         if (!inventory.Add(organ))
         {
-            world.Post($"{cold.Name} has no room for the organ.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{cold.Name}: нет места для органа." : $"{cold.Name} has no room for the organ."));
             return;
         }
 
